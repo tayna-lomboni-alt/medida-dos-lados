@@ -1,2 +1,5 @@
-# medida-dos-lados
-Este projeto é uma aplicação de console desenvolvida para calcular e comparar a área de dois triângulos (X e Y) a partir das medidas de seus lados, utilizando a Fórmula de Heron.
+## O que eu aprendi / Pratiquei
+- Aplicação de lógica matemática (Fórmula de Heron) em código.
+- Entrada e saída de dados formatados no console.
+- Introdução à Programação Orientada a Objetos (criação de classes, atributos e métodos).
+- Refatoração de código estruturado para orientado a objetos.
